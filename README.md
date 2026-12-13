@@ -8,6 +8,8 @@
 
 日本と韓国で開発経験を積み、テックリードも務めました。東京を拠点に、プロダクトエンジニアやテックリードのご相談も歓迎しています。[LinkedInで経歴を見る](https://www.linkedin.com/in/wonho-an-6432251a/?locale=ja-JP)
 
+[評価ハーネスの検証結果と再現手順](evaluation.md) — 12問を使い、回答漏れ・引用漏れ・出典違いを個別に再現した28件すべてで、該当する質問と原因を特定できました。
+
 ### 設計と実装から見る4つの個人プロジェクト
 
 | プロジェクト | 設計で重視したこと | コード |
@@ -21,10 +23,10 @@
 
 한국과 일본에서 개발자로 일했고 테크 리드도 맡았습니다. 현재 도쿄에 거주하며 개인 프로젝트는 기획부터 AWS 배포와 운영까지 혼자 맡습니다. AI 비서가 참조한 문서 버전을 추적하고, 답변에서 인용이 빠지는 경우를 반복 검증하는 평가 하네스를 만들었습니다. 한국에서도 AI 에이전트·개발 도구·풀스택 개발과 테크 리드 제안을 환영합니다.
 
-[LinkedIn 경력 보기](https://www.linkedin.com/in/wonho-an-6432251a/?locale=ko-KR) · [한국어로 프로젝트 보기](https://arlequins.github.io/beat/ko/) · [이메일로 포지션 제안하기](mailto:harlequin.beat@gmail.com)
+[합성 오류 28건 검증 결과와 재현 코드](evaluation.md) · [LinkedIn 경력 보기](https://www.linkedin.com/in/wonho-an-6432251a/?locale=ko-KR) · [한국어로 프로젝트 보기](https://arlequins.github.io/beat/ko/) · [이메일로 포지션 제안하기](mailto:harlequin.beat@gmail.com)
 
 ### Open to roles in Tokyo and Korea
 
 I build and operate AI tools independently, from the first prototype to deployment on AWS. My projects include a document-grounded assistant and an LLM evaluation harness that reports citation failures by test case. As a former tech lead, I welcome applied AI, developer productivity, full-stack and technical lead roles.
 
-[LinkedIn](https://www.linkedin.com/in/wonho-an-6432251a/) · **[harlequin.beat@gmail.com](mailto:harlequin.beat@gmail.com)**
+[How I tested the evaluator](evaluation.md) · [LinkedIn](https://www.linkedin.com/in/wonho-an-6432251a/) · **[harlequin.beat@gmail.com](mailto:harlequin.beat@gmail.com)**
