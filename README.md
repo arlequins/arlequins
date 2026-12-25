@@ -1,4 +1,4 @@
-# Wonho An / 안원호 / 安 原浩
+# arlequins
 
 **Software Engineer at IDOM · Applied AI, LLM evaluation & developer tools**
 
@@ -8,7 +8,7 @@
 
 個人開発では、課題を見つけて試作し、実装からAWSでの運用まで一人で担当しています。AIの回答を改善したときに、以前は引用できた資料が抜けていないか。同じ質問セットで繰り返し確かめ、失敗の理由をケース別に記録する[評価ハーネス](https://github.com/arlequins/template-knowledge-agent/blob/main/apps/indexer/src/evaluate-pilot-answers.ts)を作りました。
 
-韓国でWeb開発を始め、2017年から日本で働いています。ゆこゆこで開発チームリーダー、モンスターラボでテックリードを経験し、2025年1月にIDOMに入社しました。ベトナムやバングラデシュのエンジニアとの協業経験もあります。[LinkedInで経歴を見る](https://www.linkedin.com/in/wonho-an-6432251a/?locale=ja-JP)
+韓国でWeb開発を始め、2017年から日本で働いています。ゆこゆこで開発チームリーダー、モンスターラボでテックリードを経験し、2025年1月にIDOMに入社しました。ベトナムやバングラデシュのエンジニアとの協業経験もあります。
 
 **Tools**　TypeScript, React, Next.js, Java, Spring Boot, Python, AWS, Terraform
 
@@ -27,10 +27,10 @@
 
 한국에서 웹 개발을 시작해 2017년 일본으로 옮겼습니다. 유코유코에서 개발팀 리더, 몬스터랩에서 테크 리드를 거쳐 2025년 1월부터 IDOM에서 개발하고 있습니다. 개인 프로젝트는 기획부터 AWS 운영까지 직접 맡습니다. AI 비서가 어떤 문서 버전을 읽었는지 추적하고, 검색 방식을 바꾼 후 인용이 누락되는지 같은 질문으로 검증합니다. 도쿄 또는 한국에서 AI 엔지니어링, 개발 도구, 제품 개발과 테크 리드 제안을 받습니다.
 
-[합성 오류 28건 검증 결과와 재현 코드](evaluation.md) · [LinkedIn 경력 보기](https://www.linkedin.com/in/wonho-an-6432251a/?locale=ko-KR) · [한국어로 프로젝트 보기](https://arlequins.github.io/beat/ko/) · [이메일로 포지션 제안하기](mailto:harlequin.beat@gmail.com)
+[합성 오류 28건 검증 결과와 재현 코드](evaluation.md) · [한국어로 프로젝트 보기](https://arlequins.github.io/beat/ko/) · [이메일로 포지션 제안하기](mailto:harlequin.beat@gmail.com)
 
 ### Open to roles in Tokyo and Korea
 
 I started in Korea and moved to Japan in 2017. I led a development team at Yukoyuko and worked as a tech lead at Monstarlab before joining IDOM in January 2025. I build and run my own products on AWS. To test my RAG evaluator, I injected 28 faults across 12 questions and checked that it identified each case and failure type. I welcome applied AI, developer tooling, product engineering and tech lead opportunities in either Tokyo or Korea.
 
-[How I tested the evaluator](evaluation.md) · [LinkedIn](https://www.linkedin.com/in/wonho-an-6432251a/) · **[harlequin.beat@gmail.com](mailto:harlequin.beat@gmail.com)**
+[How I tested the evaluator](evaluation.md) · **[harlequin.beat@gmail.com](mailto:harlequin.beat@gmail.com)**
